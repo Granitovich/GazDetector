@@ -648,7 +648,7 @@
         "uuid": "6d8504a6-bcf6-49fe-8f03-ec0071536137"
       }
     ],
-    "used_designators": "U4,J1-5",
+    "used_designators": "U4-6,R4-12,IC1,J1-9,#PWR5-26,S1-2,LED1,C1-6,USB1",
     "variants": []
   },
   "sheets": [
