@@ -4815,6 +4815,16 @@
 		)
 		(uuid "16529302-1dd8-409f-b101-600b754a4b23")
 	)
+	(text "LED"
+		(exclude_from_sim no)
+		(at 182.372 129.54 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "1f5dfcd1-5cc9-41ce-9928-c49c245ea4eb")
+	)
 	(text "CPU"
 		(exclude_from_sim no)
 		(at 142.748 74.168 0)

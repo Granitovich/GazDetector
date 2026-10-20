@@ -5634,9 +5634,9 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R10"
-			(at -2.2725 0.055 90)
+			(at -5.2725 0.555 0)
 			(layer "F.SilkS")
-			(uuid "73f346c5-c055-480b-a8d0-f6da5260ff15")
+			(uuid "c428b48f-de44-415e-9c99-48bc6a85a170")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -5649,7 +5649,7 @@
 			(at 0 1.65 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "84ad79a3-cecf-4705-98ce-5fe9b2d5a85e")
+			(uuid "3849e3bb-6691-4fc6-bc61-cf446b193a9c")
 			(effects
 				(font
 					(size 1 1)
@@ -5661,7 +5661,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6fd7b54a-ff25-44ff-b653-f202574dc1f5")
+			(uuid "36463419-ecec-4974-964c-fcb752aa2b3c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5672,7 +5672,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6ac59015-2ca3-49d2-8550-205bf52ee2f2")
+			(uuid "7c1785c5-589c-4efd-a6c2-f03b8ffdf35f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8595,7 +8595,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "resistor")
 		(property "Reference" "R28"
-			(at 5.9125 6.5 90)
+			(at 11.4125 5.5 90)
 			(layer "F.SilkS")
 			(uuid "f1c5c40f-e7ca-4cde-8d47-a9255dae33a9")
 			(effects
@@ -11104,8 +11104,9 @@
 			(uuid "e2a80ae6-5156-4975-9e2f-0fbf7aaad12e")
 			(effects
 				(font
-					(size 0.393701 0.393701)
-					(thickness 0.15)
+					(size 0.5 0.5)
+					(thickness 0.1)
+					(bold yes)
 				)
 			)
 		)
@@ -11117,7 +11118,7 @@
 			(effects
 				(font
 					(size 0.393701 0.393701)
-					(thickness 0.15)
+					(thickness 0.098425)
 				)
 			)
 		)
@@ -11312,6 +11313,17 @@
 			(uuid "a7faaa45-3f22-43c0-a406-5bf0f06ed1f3")
 		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/LED_SMD.3dshapes/LED_0805_2012Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
@@ -11784,7 +11796,7 @@
 		(property "Reference" "J1"
 			(at -6 -5 0)
 			(layer "F.SilkS")
-			(uuid "bc5b9d02-f8c5-4ac1-8109-c391c0e89e5a")
+			(uuid "a27c85b8-fbeb-4fc0-8372-2c95ff91c596")
 			(effects
 				(font
 					(size 1 1)
@@ -11796,7 +11808,7 @@
 			(at 5.16 -7.135 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "89fed0ca-283b-48b9-92ed-73aa61853312")
+			(uuid "603d8d93-ec04-43b0-834c-8684f97093f2")
 			(effects
 				(font
 					(size 1 1)
@@ -11808,7 +11820,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b25c5323-a8b5-45a4-aeb8-6253b388b140")
+			(uuid "99142e91-0436-4cc5-b69a-8bfe089cb98e")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -11819,7 +11831,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "0476ba33-399d-433a-b31b-4732d12a5b6f")
+			(uuid "c6005770-e203-409b-a637-7ae9d1e8d727")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13208,6 +13220,16 @@
 		(uuid "dea2daff-b120-4355-beb9-9b868078c7c9")
 	)
 	(gr_line
+		(start 56 151)
+		(end 56 152)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ae5568a6-1323-4654-ade0-c5e8805195a0")
+	)
+	(gr_line
 		(start 100 110)
 		(end 100 151)
 		(stroke
@@ -13219,7 +13241,17 @@
 	)
 	(gr_line
 		(start 100 151)
-		(end 56 151)
+		(end 100 152)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c4354c70-aa22-455d-8089-4d87ca68527a")
+	)
+	(gr_line
+		(start 100 152)
+		(end 56 152)
 		(stroke
 			(width 0.05)
 			(type default)
@@ -13827,14 +13859,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "GND")
 		(uuid "ec9cb87c-9567-43c8-a1a0-47c0e65bbf40")
-	)
-	(segment
-		(start 80 117.86)
-		(end 79.32 117.18)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "9bad67c5-6109-4117-8288-4ef046245b89")
 	)
 	(segment
 		(start 58.5 145.36)
@@ -15860,15 +15884,15 @@
 		)
 		(polygon
 			(pts
-				(xy 56 110) (xy 100 110) (xy 100 151) (xy 56 151)
+				(xy 56 110) (xy 100 110) (xy 100 152) (xy 56 152)
 			)
 		)
 		(filled_polygon
 			(layer "B.Cu")
 			(pts
-				(xy 99.442539 110.520185) (xy 99.488294 110.572989) (xy 99.4995 110.6245) (xy 99.4995 150.3755)
-				(xy 99.479815 150.442539) (xy 99.427011 150.488294) (xy 99.3755 150.4995) (xy 56.6245 150.4995)
-				(xy 56.557461 150.479815) (xy 56.511706 150.427011) (xy 56.5005 150.3755) (xy 56.5005 139.022135)
+				(xy 99.442539 110.520185) (xy 99.488294 110.572989) (xy 99.4995 110.6245) (xy 99.4995 151.3755)
+				(xy 99.479815 151.442539) (xy 99.427011 151.488294) (xy 99.3755 151.4995) (xy 56.6245 151.4995)
+				(xy 56.557461 151.479815) (xy 56.511706 151.427011) (xy 56.5005 151.3755) (xy 56.5005 139.022135)
 				(xy 60.1495 139.022135) (xy 60.1495 140.81787) (xy 60.149501 140.817876) (xy 60.155908 140.877483)
 				(xy 60.206202 141.012328) (xy 60.206206 141.012335) (xy 60.292452 141.127544) (xy 60.292455 141.127547)
 				(xy 60.407664 141.213793) (xy 60.407671 141.213797) (xy 60.539082 141.26281) (xy 60.595016 141.304681)
