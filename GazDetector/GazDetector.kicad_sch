@@ -1584,6 +1584,147 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Conn_01x01_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01_Socket"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x04_Socket"
 			(pin_names
 				(offset 1.016)
@@ -4697,7 +4838,7 @@
 	)
 	(text "Dividers"
 		(exclude_from_sim no)
-		(at 245.872 88.138 0)
+		(at 245.11 87.884 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4728,7 +4869,7 @@
 	)
 	(text "ACH Sensor\n"
 		(exclude_from_sim no)
-		(at 239.522 59.182 0)
+		(at 239.522 57.912 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -5229,16 +5370,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 63.5) (xy 252.73 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d3de3bd-d415-4a62-9ef2-8e08603631f4")
-	)
-	(wire
-		(pts
 			(xy 111.76 135.89) (xy 111.76 133.35)
 		)
 		(stroke
@@ -5386,6 +5517,16 @@
 			(type default)
 		)
 		(uuid "4a09dbca-3f15-49cd-9421-375c0ce7e0ef")
+	)
+	(wire
+		(pts
+			(xy 236.22 76.2) (xy 246.38 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c887082-7a3c-4ae2-85ac-3a531b355a5d")
 	)
 	(wire
 		(pts
@@ -5549,16 +5690,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 66.04) (xy 252.73 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c0a01d1-45cf-423b-82b3-8257f2008541")
-	)
-	(wire
-		(pts
 			(xy 269.24 142.24) (xy 269.24 132.08)
 		)
 		(stroke
@@ -5609,6 +5740,16 @@
 	)
 	(wire
 		(pts
+			(xy 236.22 60.96) (xy 246.38 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "761fe385-8ef7-44b8-bc41-4c134a91ea40")
+	)
+	(wire
+		(pts
 			(xy 212.09 95.25) (xy 198.12 95.25)
 		)
 		(stroke
@@ -5646,6 +5787,16 @@
 			(type default)
 		)
 		(uuid "845bb16a-20ae-4fe6-a645-fe3cf6baeef4")
+	)
+	(wire
+		(pts
+			(xy 236.22 71.12) (xy 246.38 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "854e8003-da9d-4b2e-b2f9-61862df83ad5")
 	)
 	(wire
 		(pts
@@ -5756,16 +5907,6 @@
 			(type default)
 		)
 		(uuid "8d86d46f-9475-4d3c-8663-e781b543613f")
-	)
-	(wire
-		(pts
-			(xy 260.35 90.17) (xy 256.54 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d86f0ec-9f37-4d18-a479-3b8d8eed8167")
 	)
 	(wire
 		(pts
@@ -6006,16 +6147,6 @@
 			(type default)
 		)
 		(uuid "b240def4-847c-47b6-a585-c53652a9a79c")
-	)
-	(wire
-		(pts
-			(xy 242.57 71.12) (xy 252.73 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b87cc6b0-e123-4743-9adb-71d8349b5a9e")
 	)
 	(wire
 		(pts
@@ -6409,16 +6540,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 68.58) (xy 252.73 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6ad88ac-3fd7-41ac-9da4-7e285ce2a79d")
-	)
-	(wire
-		(pts
 			(xy 93.98 110.49) (xy 106.68 110.49)
 		)
 		(stroke
@@ -6426,6 +6547,16 @@
 			(type default)
 		)
 		(uuid "e88fd2e5-5d69-4b67-bfaf-c92673771c8c")
+	)
+	(wire
+		(pts
+			(xy 236.22 66.04) (xy 246.38 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb7243ff-99db-43da-80e3-ccc5efa4928c")
 	)
 	(wire
 		(pts
@@ -6577,16 +6708,6 @@
 		)
 		(uuid "25188ee1-9688-49c7-ac99-871fd303f108")
 	)
-	(label "Sense-"
-		(at 242.57 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "28940f19-f324-4ada-ba17-7987f9b54b12")
-	)
 	(label "SenseDiv_5V"
 		(at 83.82 93.98 180)
 		(effects
@@ -6636,6 +6757,16 @@
 			(justify right bottom)
 		)
 		(uuid "39b089ef-98ef-4c78-bdd8-e9bff1069e2a")
+	)
+	(label "Heater+"
+		(at 236.22 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a6c6de7-d679-4d40-a0e3-9ffb59bfd34f")
 	)
 	(label "SENSOR_SCL"
 		(at 212.09 90.17 180)
@@ -6747,16 +6878,6 @@
 		)
 		(uuid "6e9e52ce-95ec-465c-9832-2ea0c60f8113")
 	)
-	(label "Sense+"
-		(at 242.57 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "7cada9f8-9da7-417f-9e70-78f0b8c00678")
-	)
 	(label "V_BUS_ADC"
 		(at 93.98 110.49 0)
 		(effects
@@ -6817,16 +6938,6 @@
 		)
 		(uuid "b5de664f-553a-4a67-9ca8-9a4a3276e3e3")
 	)
-	(label "Heater+"
-		(at 242.57 63.5 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b653c035-53b0-4a14-9c4e-612ebea6af15")
-	)
 	(label "V_BUS_ADC"
 		(at 270.51 100.33 180)
 		(effects
@@ -6836,6 +6947,16 @@
 			(justify right bottom)
 		)
 		(uuid "b950839e-90ba-4635-a47f-64d5863f0667")
+	)
+	(label "Heater-"
+		(at 236.22 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b993da1c-f40f-405a-b8c0-93ea29661e8c")
 	)
 	(label "LED_G"
 		(at 212.09 92.71 180)
@@ -6917,16 +7038,6 @@
 		)
 		(uuid "db52efab-ce7b-45fe-8854-5c3e5ea1bb0d")
 	)
-	(label "Heater-"
-		(at 242.57 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "dcd92dcb-1626-4e83-bfee-748959c32019")
-	)
 	(label "USB-"
 		(at 25.4 146.05 0)
 		(effects
@@ -6957,6 +7068,16 @@
 		)
 		(uuid "e617263c-be03-4914-981b-338a85278835")
 	)
+	(label "Sense-"
+		(at 236.22 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e97bb4dd-8090-46f9-9945-dc5c12ac3990")
+	)
 	(label "SENSOR_SCL"
 		(at 90.17 151.13 0)
 		(effects
@@ -6966,6 +7087,16 @@
 			(justify left bottom)
 		)
 		(uuid "ea0cf79b-3df9-4d52-a1ce-ee84b84ca0d0")
+	)
+	(label "Sense+"
+		(at 236.22 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f325a6b9-67f8-44b0-912e-02205a9f8b66")
 	)
 	(label "Sense-"
 		(at 80.01 96.52 180)
@@ -7071,6 +7202,85 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "R9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 251.46 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "01309bd9-4830-47d7-b4a9-9a4d8471d4fd")
+		(property "Reference" "J4"
+			(at 252.73 69.8499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 252.73 72.3899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
+			(at 251.46 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 251.46 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "14f59164-97e8-4490-898e-40599d835484")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -7385,93 +7595,6 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "R17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x04_Socket")
-		(at 257.81 66.04 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05ad7d08-6b2b-4881-8b7e-83b0c559f851")
-		(property "Reference" "J7"
-			(at 260.096 69.088 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "Conn_01x04_Socket"
-			(at 241.3 73.914 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical"
-			(at 257.81 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 257.81 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 257.81 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1afdb797-65af-4532-a645-94a689527a2a")
-		)
-		(pin "3"
-			(uuid "a14ec065-af65-4a05-99f5-49ce749f1f9f")
-		)
-		(pin "2"
-			(uuid "1e01547f-1064-4978-953a-284d1842caab")
-		)
-		(pin "4"
-			(uuid "ec1da613-e8f1-4a93-9488-963e7017919b")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -10121,6 +10244,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 251.46 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e77c12d-5a80-4436-89c4-bf46492b4d55")
+		(property "Reference" "J5"
+			(at 252.73 74.9299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 252.73 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 251.46 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6df18449-300a-4d7e-8c79-418ee4490b62")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 21.59 67.31 270)
 		(unit 1)
@@ -11781,6 +11983,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 251.46 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "be5bf040-62d9-4ffe-92e3-148ab7ca11db")
+		(property "Reference" "J2"
+			(at 252.73 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 252.73 62.2299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
+			(at 251.46 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 251.46 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0735528-d2e0-42c4-9939-4b9e5696379d")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 95.25 48.26 0)
 		(unit 1)
@@ -12273,7 +12554,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 260.35 90.17 0)
+		(at 256.54 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12283,7 +12564,7 @@
 		(dnp no)
 		(uuid "d59dbdb1-560e-4c00-9752-2bc121242f79")
 		(property "Reference" "#PWR024"
-			(at 260.35 93.98 0)
+			(at 256.54 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12294,7 +12575,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 260.35 86.36 0)
+			(at 256.54 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12304,7 +12585,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 90.17 0)
+			(at 256.54 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12315,7 +12596,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 90.17 0)
+			(at 256.54 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12326,7 +12607,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 260.35 90.17 0)
+			(at 256.54 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13358,6 +13639,85 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x01_Socket")
+		(at 251.46 66.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f11a1e30-07cd-4f7a-9db1-106bad9e61ec")
+		(property "Reference" "J3"
+			(at 252.73 64.7699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01_Socket"
+			(at 252.73 67.3099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x01_P2.54mm_Vertical"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 251.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated"
+			(at 251.46 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ddc7f1e5-98c8-4d9e-942e-1b256cc4b6b1")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "J3")
 					(unit 1)
 				)
 			)
