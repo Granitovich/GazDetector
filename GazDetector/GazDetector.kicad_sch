@@ -2139,6 +2139,262 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "INA1999A1:INA199A1DCKT"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Value" "INA199A1DCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.524 1.524)
+					)
+				)
+			)
+			(property "Footprint" "DCK0006A_N"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/gpn/ina199"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "INA199A1DCKT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DCK0006A_N DCK0006A_M DCK0006A_L"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "INA199A1DCKT_0_1"
+				(polyline
+					(pts
+						(xy -12.7 12.7) (xy -12.7 -12.7)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -12.7 -12.7) (xy 12.7 -12.7)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 12.7) (xy -12.7 12.7)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 -12.7) (xy 12.7 12.7)
+					)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at -17.78 -7.62 0)
+					(length 5.08)
+					(name "REF"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 17.78 -7.62 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -17.78 7.62 0)
+					(length 5.08)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 2.54 0)
+					(length 5.08)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -17.78 -2.54 0)
+					(length 5.08)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 17.78 7.62 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "STM32G031F8P6:STM32G031F8P6TR"
 			(pin_names
 				(offset 0.254)
@@ -4658,6 +4914,18 @@
 		)
 	)
 	(rectangle
+		(start 13.97 165.1)
+		(end 87.63 195.58)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "1b773ce9-90af-4ba9-8337-94248af24520")
+	)
+	(rectangle
 		(start 154.94 13.97)
 		(end 215.9 55.88)
 		(stroke
@@ -4801,6 +5069,17 @@
 		)
 		(uuid "e0bdb035-c9ed-4269-9afd-6195b4c3b320")
 	)
+	(text "NRESET\n"
+		(exclude_from_sim no)
+		(at 21.844 172.72 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+			(justify left bottom)
+		)
+		(uuid "0596c8bd-0111-4b69-9196-539520f64da0")
+	)
 	(text "USB\n"
 		(exclude_from_sim no)
 		(at 26.162 131.318 0)
@@ -4865,9 +5144,9 @@
 		)
 		(uuid "49af1377-8fb2-4942-a822-fe6152b8f55e")
 	)
-	(text "Dividers"
+	(text "Divider"
 		(exclude_from_sim no)
-		(at 244.856 85.09 0)
+		(at 248.412 85.09 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4888,7 +5167,7 @@
 	)
 	(text "Mosfet"
 		(exclude_from_sim no)
-		(at 234.95 132.842 0)
+		(at 255.524 128.778 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -4906,17 +5185,6 @@
 			(justify left bottom)
 		)
 		(uuid "b2bb999e-ff0b-44d6-867d-d93b2c8630f9")
-	)
-	(text "NRESET\n"
-		(exclude_from_sim no)
-		(at 185.42 134.366 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-			(justify left bottom)
-		)
-		(uuid "da6f906f-581b-4181-a8e3-5815a30a3df8")
 	)
 	(text "Connectors Socket"
 		(exclude_from_sim no)
@@ -4936,7 +5204,7 @@
 		(uuid "043df084-c5d5-4169-9dbf-b506f0840199")
 	)
 	(junction
-		(at 243.84 100.33)
+		(at 256.54 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "13480dbe-ac6a-4b15-a4a9-3735693ed02d")
@@ -4954,10 +5222,10 @@
 		(uuid "1b75ba97-035b-4b73-b3b5-3bb329457a1d")
 	)
 	(junction
-		(at 196.85 138.43)
+		(at 35.56 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2d0f0ee4-5d8e-491c-9452-c880423084e0")
+		(uuid "26656e18-3237-4ce2-8354-6ac70d63bc7e")
 	)
 	(junction
 		(at 102.87 78.74)
@@ -4984,10 +5252,10 @@
 		(uuid "38ef073c-6859-4ada-9981-89c89f75e9eb")
 	)
 	(junction
-		(at 256.54 114.3)
+		(at 35.56 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "403ad64e-8a5b-4511-84bd-971861c08100")
+		(uuid "47e0065b-6365-476d-832b-96a09614b320")
 	)
 	(junction
 		(at 196.85 44.45)
@@ -4996,22 +5264,22 @@
 		(uuid "4c929be5-18df-4842-b794-39581ae5bf4b")
 	)
 	(junction
-		(at 266.7 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "51be7eea-9c0b-4ddd-ac3b-11caf9a1fa14")
-	)
-	(junction
 		(at 92.71 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5206d7b3-2f5a-4bc5-86d2-cab37bb8dc56")
 	)
 	(junction
-		(at 233.68 114.3)
+		(at 246.38 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "52e5eb73-38ac-480e-9996-40dc0f0049a3")
+	)
+	(junction
+		(at 245.11 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "55045796-5649-4a4d-8ee3-0f05a4d5981d")
 	)
 	(junction
 		(at 76.2 87.63)
@@ -5038,19 +5306,31 @@
 		(uuid "6f6fee1d-59fe-4e55-815a-fcf94ad9c17d")
 	)
 	(junction
+		(at 261.62 161.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74c3bb86-10c2-4172-9f78-d0399c1a8174")
+	)
+	(junction
 		(at 142.24 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7936567f-5ad7-4dd3-99dc-4594b2d2f1b6")
 	)
 	(junction
-		(at 250.19 147.32)
+		(at 234.95 139.7)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79498053-8738-468a-8715-7754938c937e")
 	)
 	(junction
-		(at 256.54 130.81)
+		(at 66.04 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7e13b05e-7ef6-4bd6-81b4-9195e1745168")
+	)
+	(junction
+		(at 271.78 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8e1f0d50-daa3-4da2-8829-e5e0222d6591")
@@ -5074,12 +5354,6 @@
 		(uuid "97d6ecc3-ff11-49b9-a1de-43823cb794a9")
 	)
 	(junction
-		(at 166.37 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a2011150-46be-4818-afac-c5c8372d7917")
-	)
-	(junction
 		(at 102.87 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5092,16 +5366,28 @@
 		(uuid "a626c9a7-f926-4c45-ab28-ae4ff7870fba")
 	)
 	(junction
+		(at 261.62 148.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aab71725-fcaa-497f-bf3e-a328435c6243")
+	)
+	(junction
+		(at 205.74 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ae1e7017-a6de-4425-af4f-f43125b3e4c9")
+	)
+	(junction
 		(at 25.4 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "aef9b7db-348d-4663-8f52-78a91ee832f0")
 	)
 	(junction
-		(at 166.37 146.05)
+		(at 245.11 161.29)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "afe0aafc-eb25-416c-82fc-d119138a870b")
+		(uuid "b1ab0384-67ec-493c-b8ea-73a2f893dad1")
 	)
 	(junction
 		(at 76.2 82.55)
@@ -5114,6 +5400,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b5d1b843-59c0-47c6-8d7e-1bde491d92e9")
+	)
+	(junction
+		(at 60.96 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7165253-6377-414c-8f4f-43bc7b3c307e")
+	)
+	(junction
+		(at 171.45 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b755e0ac-f71d-446b-ba06-06f54042fad9")
 	)
 	(junction
 		(at 25.4 72.39)
@@ -5146,6 +5444,12 @@
 		(uuid "dd563212-5563-4c9c-84b3-16cc6a6b3329")
 	)
 	(junction
+		(at 207.01 137.16)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "de2543f4-7e33-45d1-963e-f97a5eb11454")
+	)
+	(junction
 		(at 76.2 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5158,19 +5462,7 @@
 		(uuid "e7406467-bc0a-42b0-9044-201a2e801c19")
 	)
 	(junction
-		(at 260.35 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e7ee0c9e-15c8-438c-b32d-4d57e610bd24")
-	)
-	(junction
-		(at 191.77 143.51)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e84e2963-8339-4e03-b78e-45a80eb188fc")
-	)
-	(junction
-		(at 233.68 100.33)
+		(at 246.38 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e8fbcef7-16b6-486c-a8e2-b8e0d2592ff3")
@@ -5187,12 +5479,6 @@
 		(color 0 0 0 0)
 		(uuid "fc214872-5458-470b-a09c-14aa326d3242")
 	)
-	(junction
-		(at 256.54 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ff739b44-dead-4952-8b34-eb9a1ad0619d")
-	)
 	(wire
 		(pts
 			(xy 25.4 90.17) (xy 25.4 87.63)
@@ -5202,16 +5488,6 @@
 			(type default)
 		)
 		(uuid "0144175d-f08a-415e-8ebd-68bee3a4c7bc")
-	)
-	(wire
-		(pts
-			(xy 256.54 114.3) (xy 266.7 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "017d0489-adc5-4ffe-91c7-32c7dad540e2")
 	)
 	(wire
 		(pts
@@ -5235,6 +5511,26 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 142.24) (xy 170.18 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04757a02-8a6f-4a1b-8199-2824b3eade28")
+	)
+	(wire
+		(pts
+			(xy 168.91 133.35) (xy 171.45 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0492f615-df35-4dcd-b497-8339364641fc")
+	)
+	(wire
+		(pts
 			(xy 31.75 146.05) (xy 25.4 146.05)
 		)
 		(stroke
@@ -5245,13 +5541,23 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 114.3) (xy 233.68 109.22)
+			(xy 246.38 114.3) (xy 246.38 109.22)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "05db6f1c-f209-4814-87cb-1167d2005414")
+	)
+	(wire
+		(pts
+			(xy 245.11 157.48) (xy 245.11 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06694170-dad9-4a13-8684-0c9fd1125b35")
 	)
 	(wire
 		(pts
@@ -5265,6 +5571,16 @@
 	)
 	(wire
 		(pts
+			(xy 171.45 130.81) (xy 171.45 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06b909b2-133c-49b6-a0ad-1ccb6200de78")
+	)
+	(wire
+		(pts
 			(xy 196.85 35.56) (xy 196.85 44.45)
 		)
 		(stroke
@@ -5272,16 +5588,6 @@
 			(type default)
 		)
 		(uuid "072bab09-0d30-417f-a67e-8b2980fb0978")
-	)
-	(wire
-		(pts
-			(xy 166.37 151.13) (xy 196.85 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0766eeb0-f110-4272-a4d7-457b2c5c51e2")
 	)
 	(wire
 		(pts
@@ -5295,7 +5601,7 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 148.59) (xy 250.19 147.32)
+			(xy 234.95 140.97) (xy 234.95 139.7)
 		)
 		(stroke
 			(width 0)
@@ -5322,6 +5628,16 @@
 			(type default)
 		)
 		(uuid "0ec7ee57-d504-4260-983b-699f2e8aba32")
+	)
+	(wire
+		(pts
+			(xy 165.1 152.4) (xy 165.1 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f67b17c-b17e-4d96-aafd-ed8b12592cb4")
 	)
 	(wire
 		(pts
@@ -5375,13 +5691,23 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 100.33) (xy 243.84 101.6)
+			(xy 256.54 100.33) (xy 256.54 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1972d33e-df95-488b-a06d-8db0c1ad656e")
+	)
+	(wire
+		(pts
+			(xy 261.62 161.29) (xy 279.4 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "199be928-6aae-49e9-b2a8-f062659e6144")
 	)
 	(wire
 		(pts
@@ -5415,7 +5741,17 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 101.6) (xy 233.68 100.33)
+			(xy 245.11 148.59) (xy 245.11 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "218e7ce8-e3a2-457a-80a2-d03a2b331db2")
+	)
+	(wire
+		(pts
+			(xy 246.38 101.6) (xy 246.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5435,23 +5771,13 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 88.9) (xy 233.68 88.9)
+			(xy 228.6 88.9) (xy 246.38 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "22623e74-ddfa-4f64-aaa0-c28528f04011")
-	)
-	(wire
-		(pts
-			(xy 266.7 100.33) (xy 256.54 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "242459ea-8cfe-41a9-8f51-d5eda163b6a9")
 	)
 	(wire
 		(pts
@@ -5465,7 +5791,17 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 156.21) (xy 260.35 156.21)
+			(xy 35.56 180.34) (xy 35.56 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26e0d30e-aa21-4b47-8cfa-ec4779728cc1")
+	)
+	(wire
+		(pts
+			(xy 234.95 148.59) (xy 245.11 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5505,6 +5841,16 @@
 	)
 	(wire
 		(pts
+			(xy 60.96 175.26) (xy 60.96 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e967a25-a6b0-4e0d-b691-fa3cc7c3ea2d")
+	)
+	(wire
+		(pts
 			(xy 198.12 49.53) (xy 198.12 44.45)
 		)
 		(stroke
@@ -5512,6 +5858,16 @@
 			(type default)
 		)
 		(uuid "310c297c-463c-4fcc-9129-1ea3b15f9ed7")
+	)
+	(wire
+		(pts
+			(xy 157.48 132.08) (xy 157.48 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3247ac0e-8ea9-452c-853a-6a05d91330a4")
 	)
 	(wire
 		(pts
@@ -5545,16 +5901,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 146.05) (xy 191.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "366205f3-b3a5-4b3f-a4c7-d82f43eae934")
-	)
-	(wire
-		(pts
 			(xy 102.87 78.74) (xy 92.71 78.74)
 		)
 		(stroke
@@ -5565,7 +5911,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 140.97) (xy 252.73 130.81)
+			(xy 267.97 72.39) (xy 267.97 62.23)
 		)
 		(stroke
 			(width 0)
@@ -5605,13 +5951,13 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 138.43) (xy 191.77 143.51)
+			(xy 259.08 148.59) (xy 261.62 148.59)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "451afeed-ad29-40bd-af74-fb505133a707")
+		(uuid "427e9cb2-59c8-4514-819d-fa18f6182ae6")
 	)
 	(wire
 		(pts
@@ -5625,7 +5971,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 102.87) (xy 106.68 102.87)
+			(xy 90.17 102.87) (xy 106.68 102.87)
 		)
 		(stroke
 			(width 0)
@@ -5642,16 +5988,6 @@
 			(type default)
 		)
 		(uuid "4c887082-7a3c-4ae2-85ac-3a531b355a5d")
-	)
-	(wire
-		(pts
-			(xy 189.23 143.51) (xy 191.77 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e0d43a5-ed8a-4311-8ea0-cf1254364b45")
 	)
 	(wire
 		(pts
@@ -5685,6 +6021,26 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 152.4) (xy 205.74 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "546228b5-0d1e-43ba-ab44-ca6048d7a0aa")
+	)
+	(wire
+		(pts
+			(xy 170.18 152.4) (xy 165.1 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55040bac-e7ac-43ad-940c-41017380b263")
+	)
+	(wire
+		(pts
 			(xy 68.58 110.49) (xy 81.28 110.49)
 		)
 		(stroke
@@ -5692,6 +6048,36 @@
 			(type default)
 		)
 		(uuid "57a9368f-34cf-48bd-a85c-11aabe4e48ab")
+	)
+	(wire
+		(pts
+			(xy 196.85 129.54) (xy 213.36 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57bc0e2b-f5ec-44e1-82e4-cd27fc1fdb56")
+	)
+	(wire
+		(pts
+			(xy 35.56 182.88) (xy 35.56 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a370b22-8a55-4380-9b06-283311b35750")
+	)
+	(wire
+		(pts
+			(xy 261.62 148.59) (xy 279.4 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bc53505-1b6f-43c9-8664-0f5bb76f0602")
 	)
 	(wire
 		(pts
@@ -5712,16 +6098,6 @@
 			(type default)
 		)
 		(uuid "60d3834b-9cfe-4408-89fd-e0f08dacc6fd")
-	)
-	(wire
-		(pts
-			(xy 191.77 143.51) (xy 191.77 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6374ab7b-479c-442c-b4ff-db24204e5a81")
 	)
 	(wire
 		(pts
@@ -5775,6 +6151,16 @@
 	)
 	(wire
 		(pts
+			(xy 220.98 139.7) (xy 223.52 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "67400bd5-5832-4426-bb42-bd586144402e")
+	)
+	(wire
+		(pts
 			(xy 142.24 48.26) (xy 142.24 46.99)
 		)
 		(stroke
@@ -5792,16 +6178,6 @@
 			(type default)
 		)
 		(uuid "6a6c121a-f557-44dc-9199-ddef98c6a512")
-	)
-	(wire
-		(pts
-			(xy 260.35 157.48) (xy 260.35 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ae21a46-1bcf-4bcc-b9c5-d48bcae9697f")
 	)
 	(wire
 		(pts
@@ -5825,23 +6201,13 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 140.97) (xy 256.54 130.81)
+			(xy 271.78 72.39) (xy 271.78 62.23)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6e4f0a04-e6b7-4022-be58-b7758d9af80f")
-	)
-	(wire
-		(pts
-			(xy 256.54 101.6) (xy 256.54 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6ebcffe7-d23b-4967-84d7-0ee5982d3173")
 	)
 	(wire
 		(pts
@@ -5885,7 +6251,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 100.33) (xy 233.68 100.33)
+			(xy 256.54 100.33) (xy 246.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5915,7 +6281,57 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 152.4) (xy 260.35 156.21)
+			(xy 245.11 148.59) (xy 251.46 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b24eb6c-2da3-4283-81a1-47962478bc05")
+	)
+	(wire
+		(pts
+			(xy 168.91 137.16) (xy 168.91 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ce3716a-b99a-43d1-b307-a86e108c2633")
+	)
+	(wire
+		(pts
+			(xy 58.42 180.34) (xy 60.96 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f20ea52-ff9f-4370-8edd-23a63f4eaf00")
+	)
+	(wire
+		(pts
+			(xy 58.42 182.88) (xy 60.96 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "805c30a1-efdb-47d2-b596-f5b47389313a")
+	)
+	(wire
+		(pts
+			(xy 30.48 187.96) (xy 35.56 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8080025a-c458-4aab-9440-d2c7dcfc336b")
+	)
+	(wire
+		(pts
+			(xy 245.11 144.78) (xy 245.11 148.59)
 		)
 		(stroke
 			(width 0)
@@ -6035,7 +6451,7 @@
 	)
 	(wire
 		(pts
-			(xy 256.54 129.54) (xy 256.54 130.81)
+			(xy 271.78 60.96) (xy 271.78 62.23)
 		)
 		(stroke
 			(width 0)
@@ -6095,16 +6511,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 146.05) (xy 166.37 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "91e733d1-644b-412b-a4b1-00174323c414")
-	)
-	(wire
-		(pts
 			(xy 68.58 134.62) (xy 68.58 137.16)
 		)
 		(stroke
@@ -6115,7 +6521,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 88.9) (xy 233.68 91.44)
+			(xy 246.38 88.9) (xy 246.38 91.44)
 		)
 		(stroke
 			(width 0)
@@ -6135,7 +6541,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 130.81) (xy 256.54 130.81)
+			(xy 267.97 62.23) (xy 271.78 62.23)
 		)
 		(stroke
 			(width 0)
@@ -6145,23 +6551,13 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 147.32) (xy 250.19 147.32)
+			(xy 231.14 139.7) (xy 234.95 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9747ed93-1235-44e4-bd53-afc3f614e51d")
-	)
-	(wire
-		(pts
-			(xy 256.54 114.3) (xy 256.54 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "984ec811-ee28-41c0-a09c-9d9fe6db88fe")
 	)
 	(wire
 		(pts
@@ -6172,6 +6568,16 @@
 			(type default)
 		)
 		(uuid "995b6a61-b3ef-4efe-9a10-bab370a8363d")
+	)
+	(wire
+		(pts
+			(xy 60.96 180.34) (xy 60.96 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "997c50ae-7dcb-45e2-8525-9eab8368aed6")
 	)
 	(wire
 		(pts
@@ -6195,6 +6601,26 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 154.94) (xy 205.74 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ecd83ae-91ec-42d3-9791-cb6cd2241293")
+	)
+	(wire
+		(pts
+			(xy 207.01 137.16) (xy 205.74 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a019fed1-1ce1-4940-b526-62cfe93ef635")
+	)
+	(wire
+		(pts
 			(xy 33.02 31.75) (xy 34.29 31.75)
 		)
 		(stroke
@@ -6212,16 +6638,6 @@
 			(type default)
 		)
 		(uuid "a3c025d2-2650-4fb7-a5ba-30deb44815e4")
-	)
-	(wire
-		(pts
-			(xy 256.54 99.06) (xy 256.54 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a42232ef-e262-40e6-8e37-0a15e8147621")
 	)
 	(wire
 		(pts
@@ -6275,6 +6691,16 @@
 	)
 	(wire
 		(pts
+			(xy 156.21 147.32) (xy 170.18 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afd13b5a-fc58-44f2-a0e7-47bf68969ef2")
+	)
+	(wire
+		(pts
 			(xy 104.14 143.51) (xy 104.14 151.13)
 		)
 		(stroke
@@ -6282,6 +6708,16 @@
 			(type default)
 		)
 		(uuid "b193f157-1cd8-426f-8463-e1d2bb2a2094")
+	)
+	(wire
+		(pts
+			(xy 60.96 175.26) (xy 66.04 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1dd85d5-f008-4305-beea-f0e4d4d2b83a")
 	)
 	(wire
 		(pts
@@ -6295,23 +6731,13 @@
 	)
 	(wire
 		(pts
-			(xy 266.7 100.33) (xy 278.13 100.33)
+			(xy 207.01 149.86) (xy 207.01 154.94)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b4d2cef9-7cf4-4665-aa4b-fceb30dc5234")
-	)
-	(wire
-		(pts
-			(xy 266.7 101.6) (xy 266.7 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7613f7f-28e3-42e9-884a-80163633dd6e")
+		(uuid "b580375b-9f67-458c-97db-c3e81e282025")
 	)
 	(wire
 		(pts
@@ -6355,7 +6781,7 @@
 	)
 	(wire
 		(pts
-			(xy 260.35 133.35) (xy 260.35 142.24)
+			(xy 245.11 125.73) (xy 245.11 134.62)
 		)
 		(stroke
 			(width 0)
@@ -6375,7 +6801,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 99.06) (xy 233.68 100.33)
+			(xy 246.38 99.06) (xy 246.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6392,6 +6818,16 @@
 			(type default)
 		)
 		(uuid "c1215862-c473-4235-8f58-0a319b062326")
+	)
+	(wire
+		(pts
+			(xy 157.48 132.08) (xy 158.75 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c15fe7e7-d56a-4e3e-8423-68312e1bd576")
 	)
 	(wire
 		(pts
@@ -6415,6 +6851,26 @@
 	)
 	(wire
 		(pts
+			(xy 237.49 161.29) (xy 245.11 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c301675d-f473-46fd-b0f8-df71f382b7bc")
+	)
+	(wire
+		(pts
+			(xy 213.36 129.54) (xy 213.36 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3128ba6-2c86-40be-a844-e094784d2688")
+	)
+	(wire
+		(pts
 			(xy 212.09 107.95) (xy 198.12 107.95)
 		)
 		(stroke
@@ -6425,7 +6881,7 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 114.3) (xy 243.84 114.3)
+			(xy 246.38 114.3) (xy 256.54 114.3)
 		)
 		(stroke
 			(width 0)
@@ -6435,7 +6891,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 107.95) (xy 106.68 107.95)
+			(xy 90.17 107.95) (xy 106.68 107.95)
 		)
 		(stroke
 			(width 0)
@@ -6465,6 +6921,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 161.29) (xy 261.62 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8014da9-a5c9-479d-8618-34b1ea9ba2af")
+	)
+	(wire
+		(pts
 			(xy 105.41 34.29) (xy 102.87 34.29)
 		)
 		(stroke
@@ -6482,16 +6948,6 @@
 			(type default)
 		)
 		(uuid "c9770ce3-bd9b-4a51-8273-9cd0060831fb")
-	)
-	(wire
-		(pts
-			(xy 256.54 90.17) (xy 256.54 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9ae560e-e26e-4801-9a88-eff6a269994b")
 	)
 	(wire
 		(pts
@@ -6535,33 +6991,13 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 147.32) (xy 252.73 147.32)
+			(xy 234.95 139.7) (xy 237.49 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "cd5fd648-bd0e-48e6-85af-dec4ee86a909")
-	)
-	(wire
-		(pts
-			(xy 196.85 138.43) (xy 204.47 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cddbb634-3817-490a-9553-9a7cfbb95ea2")
-	)
-	(wire
-		(pts
-			(xy 166.37 143.51) (xy 166.37 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce39ed8a-e3ab-443e-9454-4117364ef155")
 	)
 	(wire
 		(pts
@@ -6572,6 +7008,16 @@
 			(type default)
 		)
 		(uuid "d123a127-da14-44d2-bb67-1473e15dc451")
+	)
+	(wire
+		(pts
+			(xy 171.45 133.35) (xy 171.45 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2daff35-9c27-46b7-b792-1ec33b1f0ccc")
 	)
 	(wire
 		(pts
@@ -6595,6 +7041,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 175.26) (xy 73.66 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5a30352-e3da-46fc-8786-db219938e519")
+	)
+	(wire
+		(pts
 			(xy 107.95 132.08) (xy 107.95 133.35)
 		)
 		(stroke
@@ -6615,7 +7071,17 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 100.33) (xy 243.84 100.33)
+			(xy 207.01 137.16) (xy 213.36 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dabea3ff-c366-4952-9619-3923620c8d96")
+	)
+	(wire
+		(pts
+			(xy 265.43 100.33) (xy 256.54 100.33)
 		)
 		(stroke
 			(width 0)
@@ -6645,16 +7111,6 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 138.43) (xy 196.85 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dd10f34d-d213-498b-93e1-1b4a397dd8f6")
-	)
-	(wire
-		(pts
 			(xy 68.58 100.33) (xy 81.28 100.33)
 		)
 		(stroke
@@ -6662,6 +7118,16 @@
 			(type default)
 		)
 		(uuid "dd3641c2-bd46-4b6d-8a29-a7d8a57f9dc3")
+	)
+	(wire
+		(pts
+			(xy 35.56 187.96) (xy 66.04 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de1f96b9-1afd-4cf5-be73-2fcf27e0da06")
 	)
 	(wire
 		(pts
@@ -6735,23 +7201,23 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 152.4) (xy 166.37 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e4c447c5-f84f-4cfd-8048-58fa575483a4")
-	)
-	(wire
-		(pts
-			(xy 93.98 110.49) (xy 106.68 110.49)
+			(xy 90.17 110.49) (xy 106.68 110.49)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "e88fd2e5-5d69-4b67-bfaf-c92673771c8c")
+	)
+	(wire
+		(pts
+			(xy 207.01 154.94) (xy 205.74 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9cafd7e-a1f2-4a92-aa34-87c5a1f8d346")
 	)
 	(wire
 		(pts
@@ -6765,6 +7231,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 137.16) (xy 170.18 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee116501-dd69-459c-b626-effeca877fdd")
+	)
+	(wire
+		(pts
 			(xy 67.31 137.16) (xy 67.31 138.43)
 		)
 		(stroke
@@ -6775,7 +7251,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 105.41) (xy 106.68 105.41)
+			(xy 90.17 105.41) (xy 106.68 105.41)
 		)
 		(stroke
 			(width 0)
@@ -6825,7 +7301,17 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 147.32) (xy 238.76 147.32)
+			(xy 245.11 161.29) (xy 251.46 161.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f66580df-f7fa-4993-8290-258c3d4f8ce7")
+	)
+	(wire
+		(pts
+			(xy 220.98 125.73) (xy 220.98 139.7)
 		)
 		(stroke
 			(width 0)
@@ -6893,8 +7379,18 @@
 		)
 		(uuid "0954eb9a-3774-41dd-983b-d5ed8c15a980")
 	)
+	(label "SHUNT_SENS-"
+		(at 279.4 161.29 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "10c481ce-6918-416d-b1ec-572938d8136a")
+	)
 	(label "SenseDiv_5V"
-		(at 222.25 88.9 0)
+		(at 228.6 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6902,6 +7398,16 @@
 			(justify left bottom)
 		)
 		(uuid "1809fbff-1d6d-4d9e-a6ad-ccc5f6877599")
+	)
+	(label "SHUNT_SENS+"
+		(at 279.4 148.59 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1ae9fad3-eb5f-497a-aab3-a9c2c2721353")
 	)
 	(label "SW_CLK"
 		(at 242.57 39.37 0)
@@ -6913,23 +7419,13 @@
 		)
 		(uuid "1d0d0b85-60f2-4777-9f91-8a18323d1a79")
 	)
-	(label "NRESET"
-		(at 204.47 138.43 180)
+	(label "MOSFET_PWM"
+		(at 220.98 125.73 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
-		)
-		(uuid "215b408c-fea9-49d2-a7e0-e8b9800fc8ae")
-	)
-	(label "MOSFET_PWM"
-		(at 220.98 147.32 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
 		)
 		(uuid "25188ee1-9688-49c7-ac99-871fd303f108")
 	)
@@ -6954,7 +7450,7 @@
 		(uuid "34a72693-05e0-475f-9a6c-6cf4e3e26291")
 	)
 	(label "MUX_S3"
-		(at 93.98 107.95 0)
+		(at 90.17 107.95 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6964,7 +7460,7 @@
 		(uuid "34fb7395-8d16-466d-9eaa-36aa938c38c7")
 	)
 	(label "Heater-"
-		(at 260.35 133.35 270)
+		(at 245.11 125.73 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7043,6 +7539,16 @@
 		)
 		(uuid "4774a260-d10d-4136-b54e-b5d6bc0a17d1")
 	)
+	(label "NRESET"
+		(at 73.66 175.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4905c336-2f5f-49a4-9ead-26da4a7a88a3")
+	)
 	(label "MUX_S2"
 		(at 212.09 97.79 180)
 		(effects
@@ -7083,8 +7589,18 @@
 		)
 		(uuid "5620045a-2195-4682-8129-b260037e37bf")
 	)
+	(label "HEATER_CURRENT"
+		(at 196.85 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5a7724b8-dc97-4670-b08f-c221a50c11d3")
+	)
 	(label "ACH_IN"
-		(at 93.98 105.41 0)
+		(at 90.17 105.41 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7114,7 +7630,7 @@
 		(uuid "65e13dfe-594d-4ebe-b20f-06a4017f345f")
 	)
 	(label "Sense+"
-		(at 252.73 140.97 90)
+		(at 267.97 72.39 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7123,8 +7639,8 @@
 		)
 		(uuid "6e9e52ce-95ec-465c-9832-2ea0c60f8113")
 	)
-	(label "V_BUS_ADC"
-		(at 93.98 110.49 0)
+	(label "HEATER_CURRENT"
+		(at 90.17 110.49 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7183,16 +7699,6 @@
 		)
 		(uuid "b5de664f-553a-4a67-9ca8-9a4a3276e3e3")
 	)
-	(label "V_BUS_ADC"
-		(at 278.13 100.33 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "b950839e-90ba-4635-a47f-64d5863f0667")
-	)
 	(label "Heater-"
 		(at 236.22 66.04 0)
 		(effects
@@ -7202,6 +7708,16 @@
 			(justify left bottom)
 		)
 		(uuid "b993da1c-f40f-405a-b8c0-93ea29661e8c")
+	)
+	(label "SHUNT_SENS+"
+		(at 156.21 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be6860bb-5c73-47e6-a311-4f30d9228806")
 	)
 	(label "LED_G"
 		(at 212.09 92.71 180)
@@ -7224,7 +7740,7 @@
 		(uuid "c3c1ba10-f78c-47f4-ba1e-d1211f2cf115")
 	)
 	(label "MOSFET_PWM"
-		(at 93.98 102.87 0)
+		(at 90.17 102.87 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7244,7 +7760,7 @@
 		(uuid "c6ce3fa9-25b5-40a4-aeb7-55a583b26438")
 	)
 	(label "Heater+"
-		(at 256.54 140.97 90)
+		(at 271.78 72.39 90)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7254,7 +7770,7 @@
 		(uuid "d2398e73-0940-4a4e-859a-13eb2e6646dc")
 	)
 	(label "ACH_IN"
-		(at 252.73 100.33 180)
+		(at 265.43 100.33 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7352,6 +7868,16 @@
 			(justify right bottom)
 		)
 		(uuid "f3b59ed1-f733-4fec-a7e3-ae386b2d799f")
+	)
+	(label "SHUNT_SENS-"
+		(at 156.21 147.32 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f788f6ab-544f-4614-8dcb-bb164eb86114")
 	)
 	(label "LED_R"
 		(at 212.09 95.25 180)
@@ -7847,6 +8373,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+3.3V")
+		(at 171.45 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "07313721-1c24-4896-9823-2296c77257cc")
+		(property "Reference" "#PWR030"
+			(at 171.45 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 171.45 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 171.45 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 171.45 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 171.45 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5afe4239-3409-446c-8e57-3fe8ce1e2898")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 104.14 139.7 0)
 		(unit 1)
@@ -8318,8 +8921,175 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
+		(at 207.01 137.16 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "14bdc588-d565-4c66-a8f8-cf01b3e2556d")
+		(property "Reference" "C7"
+			(at 210.058 143.51 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 209.296 145.796 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
+			(at 110.82 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
+			(at 10.82 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
+			(at 207.01 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.95"
+			(at -189.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at -289.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
+			(at -389.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
+			(at -489.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
+			(at -589.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CL21B104KBCNNNC"
+			(at -689.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
+			(at -789.18 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "3d8ff35a-9ed0-4284-ae1c-759764720b9f")
+		)
+		(pin "1"
+			(uuid "3e25830f-f8da-419e-af88-76b979e0d651")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 233.68 105.41 180)
+		(at 246.38 105.41 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8330,7 +9100,7 @@
 		(fields_autoplaced yes)
 		(uuid "1561c477-bc98-41db-96b1-232ef14cbae1")
 		(property "Reference" "R21"
-			(at 236.22 104.1399 0)
+			(at 248.92 104.1399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8340,8 +9110,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "3k"
-			(at 236.22 106.6799 0)
+		(property "Value" "30k"
+			(at 248.92 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8352,7 +9122,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 235.458 105.41 90)
+			(at 248.158 105.41 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8363,7 +9133,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 105.41 0)
+			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8374,7 +9144,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 233.68 105.41 0)
+			(at 246.38 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8479,7 +9249,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 233.68 95.25 180)
+		(at 246.38 95.25 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8490,7 +9260,7 @@
 		(fields_autoplaced yes)
 		(uuid "1bc73e44-bceb-4695-a92d-bab0de1238b1")
 		(property "Reference" "R20"
-			(at 236.22 93.9799 0)
+			(at 248.92 93.9799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8500,8 +9270,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "2k"
-			(at 236.22 96.5199 0)
+		(property "Value" "20k"
+			(at 248.92 96.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8512,7 +9282,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 235.458 95.25 90)
+			(at 248.158 95.25 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8523,7 +9293,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 95.25 0)
+			(at 246.38 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8534,7 +9304,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 233.68 95.25 0)
+			(at 246.38 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8554,255 +9324,6 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "R20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
-		(at 266.7 101.6 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1e8c039b-a5e7-46e3-92c3-1044e667ca7d")
-		(property "Reference" "C7"
-			(at 269.748 107.95 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 267.462 110.49 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
-			(at 170.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
-			(at 70.51 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
-			(at 266.7 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.95"
-			(at -129.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "SAMSUNG"
-			(at -229.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
-			(at -329.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
-			(at -429.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
-			(at -529.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "CL21B104KBCNNNC"
-			(at -629.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
-			(at -729.49 110.49 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "44f5bf2a-f4d6-4c83-9426-df2ac3c83159")
-		)
-		(pin "1"
-			(uuid "83920d25-17fa-46af-a38a-e342e853dfa7")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 256.54 105.41 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "25a6a50c-d72b-4724-93f4-148fccb03a49")
-		(property "Reference" "R23"
-			(at 259.08 104.1399 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "3k"
-			(at 259.08 106.6799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 258.318 105.41 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 256.54 105.41 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e0db5899-6700-4f33-9b34-e0da5393c4a0")
-		)
-		(pin "1"
-			(uuid "c7db8d7e-0f84-4995-bc7f-68e091094a69")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -8978,7 +9499,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 233.68 114.3 0)
+		(at 246.38 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8989,7 +9510,7 @@
 		(fields_autoplaced yes)
 		(uuid "3372e64b-97bf-4b77-aa8c-91132434566a")
 		(property "Reference" "#PWR023"
-			(at 233.68 120.65 0)
+			(at 246.38 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,7 +9521,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.68 119.38 0)
+			(at 246.38 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9010,7 +9531,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.68 114.3 0)
+			(at 246.38 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9021,7 +9542,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 114.3 0)
+			(at 246.38 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9032,7 +9553,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 233.68 114.3 0)
+			(at 246.38 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9055,176 +9576,8 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
-		(at 196.85 138.43 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3518b550-89b6-48d1-b58d-ab1f80604ddd")
-		(property "Reference" "C6"
-			(at 200.66 143.5099 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 200.66 146.0499 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
-			(at 100.66 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
-			(at 0.66 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
-			(at 196.85 138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.95"
-			(at -199.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "SAMSUNG"
-			(at -299.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
-			(at -399.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
-			(at -499.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
-			(at -599.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "CL21B104KBCNNNC"
-			(at -699.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
-			(at -799.34 147.32 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "5504b9e4-c084-47ae-88aa-c6cab131515a")
-		)
-		(pin "1"
-			(uuid "9550eeb1-0430-4e55-817d-39e9c003f431")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Transistor_FET:IRLML6244")
-		(at 257.81 147.32 0)
+		(at 242.57 139.7 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9234,7 +9587,7 @@
 		(dnp no)
 		(uuid "36a276a3-8c66-4c02-b0d6-b028f49f8726")
 		(property "Reference" "Q1"
-			(at 263.398 145.034 0)
+			(at 248.158 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9245,7 +9598,7 @@
 			)
 		)
 		(property "Value" "IRLML6244"
-			(at 263.398 147.32 0)
+			(at 248.158 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9256,7 +9609,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 262.89 149.225 0)
+			(at 247.65 141.605 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9269,7 +9622,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IRLML6244-DataSheet-v01_01-EN.pdf?fileId=5546d462533600a4015356686fed261f"
-			(at 262.89 151.13 0)
+			(at 247.65 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9281,7 +9634,7 @@
 			)
 		)
 		(property "Description" "6.3A Id, 20V Vds, 21mOhm Rds, N-Channel StrongIRFET Power MOSFET, SOT-23"
-			(at 257.81 147.32 0)
+			(at 242.57 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9502,6 +9855,174 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
+		(at 66.04 175.26 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3f173e44-d666-4c17-b064-6a4fa5c74755")
+		(property "Reference" "C6"
+			(at 69.85 180.3399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 69.85 182.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
+			(at -30.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
+			(at -130.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
+			(at 66.04 175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.95"
+			(at -330.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at -430.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
+			(at -530.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
+			(at -630.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
+			(at -730.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CL21B104KBCNNNC"
+			(at -830.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
+			(at -930.15 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "c2fb9c0d-6378-4d54-9195-88eaafaa05a4")
+		)
+		(pin "1"
+			(uuid "58ccde79-afeb-42e0-be1c-7580e6cb2700")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 20.32 35.56 0)
 		(unit 1)
@@ -9653,6 +10174,163 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 255.27 161.29 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4b7746a3-541e-4f36-b2bf-4617210e2cc6")
+		(property "Reference" "R32"
+			(at 255.27 156.972 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 Ohm"
+			(at 255.27 159.004 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 255.27 159.512 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 255.27 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da8851a8-dac8-49f5-8450-988ac1fde2d3")
+		)
+		(pin "2"
+			(uuid "f0b14843-bdf7-41c4-9a04-c8c325d2436f")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 205.74 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4d09a5a2-e0f2-4b7f-b574-428c013f0275")
+		(property "Reference" "#PWR031"
+			(at 205.74 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 205.74 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 205.74 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b0049e48-7ddf-4611-b600-b24067681dab")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -9978,7 +10656,7 @@
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
-		(at 243.84 101.6 270)
+		(at 256.54 101.6 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9988,7 +10666,7 @@
 		(dnp no)
 		(uuid "586b18fc-f17c-458e-b1e2-bb25eff58d34")
 		(property "Reference" "C5"
-			(at 246.888 107.95 90)
+			(at 259.588 107.95 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9999,7 +10677,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 246.126 110.236 90)
+			(at 258.826 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10010,7 +10688,7 @@
 			)
 		)
 		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
-			(at 147.65 110.49 0)
+			(at 160.35 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10022,7 +10700,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
-			(at 47.65 110.49 0)
+			(at 60.35 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10034,7 +10712,7 @@
 			)
 		)
 		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
-			(at 243.84 101.6 0)
+			(at 256.54 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10045,7 +10723,7 @@
 			)
 		)
 		(property "Height" "0.95"
-			(at -152.35 110.49 0)
+			(at -139.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10057,7 +10735,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "SAMSUNG"
-			(at -252.35 110.49 0)
+			(at -239.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10069,7 +10747,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
-			(at -352.35 110.49 0)
+			(at -339.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10081,7 +10759,7 @@
 			)
 		)
 		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
-			(at -452.35 110.49 0)
+			(at -439.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10093,7 +10771,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
-			(at -552.35 110.49 0)
+			(at -539.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10105,7 +10783,7 @@
 			)
 		)
 		(property "Arrow Part Number" "CL21B104KBCNNNC"
-			(at -652.35 110.49 0)
+			(at -639.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10117,7 +10795,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
-			(at -752.35 110.49 0)
+			(at -739.65 110.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10145,7 +10823,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 256.54 129.54 0)
+		(at 271.78 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10155,7 +10833,7 @@
 		(dnp no)
 		(uuid "5b2c5685-7c31-4615-bda5-a6cd32cbd8b4")
 		(property "Reference" "#PWR021"
-			(at 256.54 133.35 0)
+			(at 271.78 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10166,7 +10844,7 @@
 			)
 		)
 		(property "Value" "VBUS"
-			(at 256.54 125.73 0)
+			(at 271.78 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10176,7 +10854,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 129.54 0)
+			(at 271.78 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10187,7 +10865,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 129.54 0)
+			(at 271.78 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10198,7 +10876,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 256.54 129.54 0)
+			(at 271.78 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10222,7 +10900,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 260.35 157.48 0)
+		(at 237.49 161.29 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10232,7 +10910,7 @@
 		(dnp no)
 		(uuid "5c3b8cb5-c4a4-4dc5-83ee-220fccbcdcce")
 		(property "Reference" "#PWR020"
-			(at 260.35 163.83 0)
+			(at 231.14 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10243,7 +10921,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 260.35 161.544 0)
+			(at 233.426 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10253,7 +10931,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 260.35 157.48 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10264,7 +10942,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 260.35 157.48 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10275,7 +10953,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 260.35 157.48 0)
+			(at 237.49 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11135,84 +11813,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 256.54 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "779a7cfe-3f60-4668-b66c-998d5f3473bd")
-		(property "Reference" "#PWR04"
-			(at 256.54 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 256.54 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 256.54 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 256.54 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "455085d3-fc4c-43d0-af08-e207e58ccd9b")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
 		(at 102.87 34.29 270)
 		(unit 1)
@@ -11381,6 +11981,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 165.1 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7e07fcbe-cb82-432c-85d9-32c6e177061c")
+		(property "Reference" "#PWR033"
+			(at 165.1 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 165.1 162.56 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 165.1 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "418e1759-5c95-45e6-b96b-47c3676dd231")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 240.03 44.45 0)
 		(unit 1)
 		(body_style 1)
@@ -11537,7 +12215,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 242.57 147.32 90)
+		(at 227.33 139.7 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11547,7 +12225,7 @@
 		(dnp no)
 		(uuid "810c6626-ce45-4edb-bb4e-cec3f6115a00")
 		(property "Reference" "R24"
-			(at 242.57 149.86 90)
+			(at 227.33 142.24 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11557,7 +12235,7 @@
 			)
 		)
 		(property "Value" "220 Ohm"
-			(at 242.57 151.892 90)
+			(at 227.33 144.272 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11567,7 +12245,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 242.57 149.098 90)
+			(at 227.33 141.478 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11578,7 +12256,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 147.32 0)
+			(at 227.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11589,7 +12267,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 242.57 147.32 0)
+			(at 227.33 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11609,6 +12287,173 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
+		(at 261.62 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8166a329-d98d-47cb-8f76-c30700de686e")
+		(property "Reference" "C9"
+			(at 265.938 152.146 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 264.922 154.94 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
+			(at 165.43 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
+			(at 65.43 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
+			(at 261.62 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.95"
+			(at -134.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at -234.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
+			(at -334.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
+			(at -434.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
+			(at -534.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CL21B104KBCNNNC"
+			(at -634.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
+			(at -734.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "d948a342-3eec-40d9-9620-3ceeeb5d9027")
+		)
+		(pin "1"
+			(uuid "92673c45-9c6a-41f6-974a-a18df30f9b0c")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -12518,8 +13363,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 166.37 152.4 0)
+		(lib_id "Device:R")
+		(at 245.11 153.67 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12527,11 +13372,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "90eeadc9-a32a-4287-a393-ddaf8b9caa64")
-		(property "Reference" "#PWR019"
-			(at 166.37 158.75 0)
-			(hide yes)
+		(uuid "8f660ac8-87a9-4a9c-9458-1de8ac55d967")
+		(property "Reference" "R30"
+			(at 242.57 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12540,18 +13383,18 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 166.37 157.48 0)
+		(property "Value" "30 mOhm"
+			(at 247.396 153.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1.016 1.016)
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 166.37 152.4 0)
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
+			(at 246.888 153.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12562,7 +13405,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 166.37 152.4 0)
+			(at 245.11 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12572,8 +13415,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 152.4 0)
+		(property "Description" "Resistor"
+			(at 245.11 153.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12584,12 +13427,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "0cadfd0e-bc87-4621-972b-1e9f9674d0be")
+			(uuid "53ed6891-ebab-4479-b2ad-b53f2e233b85")
+		)
+		(pin "2"
+			(uuid "bf8386ef-af6c-4b28-8989-f8680ec659cc")
 		)
 		(instances
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "#PWR019")
+					(reference "R30")
 					(unit 1)
 				)
 			)
@@ -12833,6 +13679,173 @@
 		)
 	)
 	(symbol
+		(lib_id "SamacSys_Parts:CL21B104KBCNNNC")
+		(at 158.75 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a6404805-a89b-4788-8536-695db76ddf86")
+		(property "Reference" "C8"
+			(at 163.83 127.762 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 162.814 136.906 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:CAPC2012X95N"
+			(at 167.64 228.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://datasheet.datasheetarchive.com/originals/distributors/Datasheets_SAMA/86a3eaf0882763ef32124d5901f9b833.pdf"
+			(at 167.64 328.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Samsung Electro-Mechanics 0805 (2012M) 100nF Multilayer Ceramic Capacitor MLCC 50V dc +/-10% SMD CL21B104KBCNNNC"
+			(at 158.75 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "0.95"
+			(at 167.64 528.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "SAMSUNG"
+			(at 167.64 628.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "CL21B104KBCNNNC"
+			(at 167.64 728.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" "187-CL21B104KBCNNNC"
+			(at 167.64 828.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Samsung-Electro-Mechanics/CL21B104KBCNNNC?qs=349EhDEZ59pEfpnm5yBEmQ%3D%3D"
+			(at 167.64 928.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "CL21B104KBCNNNC"
+			(at 167.64 1028.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/cl21b104kbcnnnc/samsung-electro-mechanics?utm_currency=USD&region=nac"
+			(at 167.64 1128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "2"
+			(uuid "261327e0-54c6-4d37-9d39-cc77c68909db")
+		)
+		(pin "1"
+			(uuid "6ecc3713-8228-469d-9aa1-3da2ccf182c5")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 107.95 132.08 0)
 		(unit 1)
@@ -12904,6 +13917,100 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "INA1999A1:INA199A1DCKT")
+		(at 187.96 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ad446b27-d088-4f54-9467-219c1cc557dc")
+		(property "Reference" "U6"
+			(at 187.96 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Value" "INA199A1DCKT"
+			(at 187.96 129.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Footprint" "INA199A1DCKT:SOT65P210X110-6N"
+			(at 187.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/gpn/ina199"
+			(at 187.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 187.96 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b32b4245-8fd2-48d1-a383-0f16e3714309")
+		)
+		(pin "3"
+			(uuid "3d040e4b-e76f-4457-8819-c1b572e2c4c9")
+		)
+		(pin "1"
+			(uuid "639a3c63-4c90-4960-ae83-f792f9f0d2f6")
+		)
+		(pin "5"
+			(uuid "77602d88-9ad1-4e0b-84ae-7b7ab91aab38")
+		)
+		(pin "4"
+			(uuid "7ed425e3-f5fe-47fa-bf88-d855a6eb8062")
+		)
+		(pin "6"
+			(uuid "adcdd99f-9ac1-425a-b081-b075f82d62f1")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -13261,8 +14368,8 @@
 		)
 	)
 	(symbol
-		(lib_id "SamacSys_Parts:EVQQ2B03W")
-		(at 166.37 143.51 0)
+		(lib_id "power:GND")
+		(at 157.48 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13270,54 +14377,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cceb0749-dee6-4d21-a199-fa53d8d22ba0")
-		(property "Reference" "S1"
-			(at 177.8 135.89 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "EVQQ2B03W"
-			(at 177.8 138.43 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "SamacSys_Parts:EVQQ2"
-			(at 185.42 238.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://industry.panasonic.com/ac/cdn/e/control/switch/light-touch/catalog/sw_lt_eng_6s_th.pdf"
-			(at 185.42 338.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Tact switch,SMT,SPST,no GND,wht,0.5N O/F White Push Plate Tactile Switch, SPST-NO 20 mA 3.1mm"
-			(at 166.37 143.51 0)
+		(uuid "c2d96ee1-c307-43c8-be3d-303fb8c15c2a")
+		(property "Reference" "#PWR032"
+			(at 157.48 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13327,217 +14389,8 @@
 				)
 			)
 		)
-		(property "Height" ""
-			(at 185.42 538.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Panasonic"
-			(at 185.42 638.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "EVQQ2B03W"
-			(at 185.42 738.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 185.42 838.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 185.42 938.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "EVQQ2B03W"
-			(at 185.42 1038.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/evq-q2b03w/panasonic?utm_currency=USD&region=europe"
-			(at 185.42 1138.43 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "1"
-			(uuid "a6f3db79-8680-41d6-a9b2-07162b51a99f")
-		)
-		(pin "2"
-			(uuid "aacdce85-bf1d-4f4d-953d-fea6ce984ba4")
-		)
-		(pin "3"
-			(uuid "818d98b4-9d9b-4887-b32b-a87f1825eeff")
-		)
-		(pin "4"
-			(uuid "24980088-ce87-4903-835b-08ed379663ca")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "S1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 256.54 95.25 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd9f5c1f-1ce9-4bf3-941e-d36fe78ae2b4")
-		(property "Reference" "R22"
-			(at 259.08 93.9799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2k"
-			(at 259.08 96.5199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 258.318 95.25 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 256.54 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 256.54 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "746bad37-53c3-4d8a-b87f-d3fb73a94e89")
-		)
-		(pin "1"
-			(uuid "e46d5c21-cdd8-45d0-ac1a-37c225f2b0f9")
-		)
-		(instances
-			(project "GazDetector"
-				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 256.54 90.17 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d59dbdb1-560e-4c00-9752-2bc121242f79")
-		(property "Reference" "#PWR024"
-			(at 256.54 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VBUS"
-			(at 256.54 86.36 0)
+		(property "Value" "GND"
+			(at 157.48 137.414 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13547,7 +14400,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 256.54 90.17 0)
+			(at 157.48 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13558,7 +14411,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 256.54 90.17 0)
+			(at 157.48 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13568,8 +14421,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 256.54 90.17 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 157.48 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13580,12 +14433,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "37c307f3-d640-47d1-9063-3627106a5c2e")
+			(uuid "2587ab2f-3b20-4415-b430-163f33ef8ea8")
 		)
 		(instances
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
-					(reference "#PWR024")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -14237,7 +15090,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 250.19 152.4 180)
+		(at 234.95 144.78 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14247,7 +15100,7 @@
 		(dnp no)
 		(uuid "e9589e1b-2cd5-4233-9a95-63322641dc37")
 		(property "Reference" "R25"
-			(at 254 152.4 0)
+			(at 238.76 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14257,7 +15110,7 @@
 			)
 		)
 		(property "Value" "10 kOhm"
-			(at 255.524 154.178 0)
+			(at 240.284 146.558 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14267,7 +15120,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 251.968 152.4 90)
+			(at 236.728 144.78 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14278,7 +15131,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 250.19 152.4 0)
+			(at 234.95 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14289,7 +15142,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 250.19 152.4 0)
+			(at 234.95 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14529,6 +15382,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 30.48 187.96 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea47e96d-3748-4720-81a8-fdc5cc10cd98")
+		(property "Reference" "#PWR019"
+			(at 24.13 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 29.21 184.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 30.48 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 30.48 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 30.48 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a18f2dc6-9f3f-40a1-a8ad-613b4cf3a5d2")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 92.71 64.77 0)
 		(unit 1)
@@ -14600,6 +15531,178 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "#PWR09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SamacSys_Parts:EVQQ2B03W")
+		(at 35.56 180.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f0354c85-e9d3-4017-be8a-60abf8f1bf65")
+		(property "Reference" "S1"
+			(at 46.99 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "EVQQ2B03W"
+			(at 46.99 175.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "SamacSys_Parts:EVQQ2"
+			(at 54.61 275.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://industry.panasonic.com/ac/cdn/e/control/switch/light-touch/catalog/sw_lt_eng_6s_th.pdf"
+			(at 54.61 375.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "Tact switch,SMT,SPST,no GND,wht,0.5N O/F White Push Plate Tactile Switch, SPST-NO 20 mA 3.1mm"
+			(at 35.56 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" ""
+			(at 54.61 575.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Name" "Panasonic"
+			(at 54.61 675.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Manufacturer_Part_Number" "EVQQ2B03W"
+			(at 54.61 775.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Part Number" ""
+			(at 54.61 875.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Mouser Price/Stock" ""
+			(at 54.61 975.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Part Number" "EVQQ2B03W"
+			(at 54.61 1075.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/evq-q2b03w/panasonic?utm_currency=USD&region=europe"
+			(at 54.61 1175.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "1"
+			(uuid "b397f214-0ebb-4a8a-8412-5b4ed2ee8e6a")
+		)
+		(pin "2"
+			(uuid "5d83c22d-e40e-4e4d-bd8f-e0f6da19f84f")
+		)
+		(pin "3"
+			(uuid "fc53abb4-62c8-4bc1-9c9f-7b3616ed613f")
+		)
+		(pin "4"
+			(uuid "350eab71-0722-4a02-b136-d4db832c9229")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "S1")
 					(unit 1)
 				)
 			)
@@ -14680,6 +15783,85 @@
 			(project "GazDetector"
 				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
 					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 255.27 148.59 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f27087fd-3d23-40d8-94d8-4ed4771c2ab9")
+		(property "Reference" "R31"
+			(at 255.27 144.272 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100 Ohm"
+			(at 255.27 146.304 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(at 255.27 146.812 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 255.27 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 255.27 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dc65223-b306-4b2c-969b-989d3c3fdf58")
+		)
+		(pin "2"
+			(uuid "d48ef112-0f08-4722-81eb-ded4540be620")
+		)
+		(instances
+			(project "GazDetector"
+				(path "/6d8504a6-bcf6-49fe-8f03-ec0071536137"
+					(reference "R31")
 					(unit 1)
 				)
 			)
