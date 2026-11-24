@@ -7920,8 +7920,8 @@
 				)
 			)
 		)
-		(property "Value" "39 kOhm"
-			(at 20.828 89.916 90)
+		(property "Value" "3.9 kOhm"
+			(at 19.558 89.916 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8079,7 +8079,7 @@
 				)
 			)
 		)
-		(property "Value" "240 kOhm"
+		(property "Value" "24 kOhm"
 			(at 19.812 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8235,8 +8235,8 @@
 				)
 			)
 		)
-		(property "Value" "62 kOhm"
-			(at 20.828 87.63 90)
+		(property "Value" "6.2 kOhm"
+			(at 19.558 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10121,7 +10121,7 @@
 				)
 			)
 		)
-		(property "Value" "620 kOhm"
+		(property "Value" "62 kOhm"
 			(at 19.812 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10357,7 +10357,7 @@
 				)
 			)
 		)
-		(property "Value" "16 kOhm"
+		(property "Value" "1.6 kOhm"
 			(at 82.042 75.184 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10436,7 +10436,7 @@
 				)
 			)
 		)
-		(property "Value" "100 kOhm"
+		(property "Value" "10 kOhm"
 			(at 19.812 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10515,7 +10515,7 @@
 				)
 			)
 		)
-		(property "Value" "24 kOhm"
+		(property "Value" "2.4 kOhm"
 			(at 82.042 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10996,7 +10996,7 @@
 				)
 			)
 		)
-		(property "Value" "390 kOhm"
+		(property "Value" "39 kOhm"
 			(at 19.812 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11754,7 +11754,7 @@
 				)
 			)
 		)
-		(property "Value" "3.9 kOhm"
+		(property "Value" "390 Ohm"
 			(at 82.042 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12480,7 +12480,7 @@
 				)
 			)
 		)
-		(property "Value" "1.6 kOhm"
+		(property "Value" "160 Ohm"
 			(at 82.042 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13541,7 +13541,7 @@
 				)
 			)
 		)
-		(property "Value" "160 kOhm"
+		(property "Value" "16 kOhm"
 			(at 19.812 82.55 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13620,8 +13620,8 @@
 				)
 			)
 		)
-		(property "Value" "1 kOhm"
-			(at 83.058 90.17 90)
+		(property "Value" "100 Ohm"
+			(at 82.042 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13944,7 +13944,7 @@
 				)
 			)
 		)
-		(property "Value" "INA199A1DCKT"
+		(property "Value" "INA199A2DCKT"
 			(at 187.96 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14152,7 +14152,7 @@
 				)
 			)
 		)
-		(property "Value" "2.4 kOhm"
+		(property "Value" "240 Ohm"
 			(at 82.042 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14465,8 +14465,8 @@
 				)
 			)
 		)
-		(property "Value" "10 kOhm"
-			(at 82.042 77.47 90)
+		(property "Value" "1 kOhm"
+			(at 82.804 77.724 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15030,7 +15030,7 @@
 				)
 			)
 		)
-		(property "Value" "6.2 kOhm"
+		(property "Value" "620 Ohm"
 			(at 82.042 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15188,8 +15188,8 @@
 				)
 			)
 		)
-		(property "Value" "1 MOhm"
-			(at 20.828 72.39 90)
+		(property "Value" "100 kOhm"
+			(at 19.304 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
