@@ -5186,6 +5186,16 @@
 		)
 		(uuid "b2bb999e-ff0b-44d6-867d-d93b2c8630f9")
 	)
+	(text "INA199 Diff. Filter: fc ≈ 169 Hz"
+		(exclude_from_sim no)
+		(at 263.398 133.35 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b77ed817-3f73-4af6-9a10-b11f78ec9a65")
+	)
 	(text "Connectors Socket"
 		(exclude_from_sim no)
 		(at 231.394 21.082 0)
@@ -10200,7 +10210,7 @@
 				)
 			)
 		)
-		(property "Value" "100 Ohm"
+		(property "Value" "10 Ohm"
 			(at 255.27 159.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12314,7 +12324,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "47uF"
 			(at 264.922 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15809,7 +15819,7 @@
 				)
 			)
 		)
-		(property "Value" "100 Ohm"
+		(property "Value" "10 Ohm"
 			(at 255.27 146.304 90)
 			(show_name no)
 			(do_not_autoplace no)
